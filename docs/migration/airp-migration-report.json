@@ -1,0 +1,3300 @@
+{
+  "generatedAt": "2026-07-12T15:24:35.276Z",
+  "mode": "dry-run",
+  "legacyRoot": "D:/codebaby/Opencode--AIRP-SillyTavern",
+  "targetRoot": "D:\\codebaby\\omp\\agent-tavern-next",
+  "totals": {
+    "character": 6,
+    "preset": 66,
+    "worldbook": 13,
+    "regex": 18,
+    "variables": 6,
+    "asset": 4,
+    "errors": 0
+  },
+  "items": [
+    {
+      "kind": "character",
+      "id": "card-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\card-1\\card.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\characters\\card-1.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "variables",
+      "id": "card-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\card-1\\variables.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\variables\\card-1.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "worldbook",
+      "id": "card-1_embedded",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\card-1\\card.json#character_book",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\worldbooks\\card-1_embedded.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "worldbook",
+      "id": "card-1_main",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\card-1\\worldbooks\\main.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\worldbooks\\card-1_main.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "character",
+      "id": "example-card",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\example-card\\card.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\characters\\example-card.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "variables",
+      "id": "example-card",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\example-card\\variables.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\variables\\example-card.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "worldbook",
+      "id": "example-card_embedded",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\example-card\\card.json#character_book",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\worldbooks\\example-card_embedded.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "worldbook",
+      "id": "example-card_main",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\example-card\\worldbooks\\main.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\worldbooks\\example-card_main.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "character",
+      "id": "import_人生__834349",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\import_人生__834349\\card.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\characters\\import_人生__834349.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "variables",
+      "id": "import_人生__834349",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\import_人生__834349\\variables.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\variables\\import_人生__834349.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "worldbook",
+      "id": "import_人生__834349_embedded",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\import_人生__834349\\card.json#character_book",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\worldbooks\\import_人生__834349_embedded.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "worldbook",
+      "id": "import_人生__834349_main",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\import_人生__834349\\worldbooks\\main.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\worldbooks\\import_人生__834349_main.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "asset",
+      "id": "import_人生__834349/import_人生__834349.png",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\import_人生__834349\\import_人生__834349.png",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\assets\\characters\\import_人生__834349\\import_人生__834349.png",
+      "status": "parsed"
+    },
+    {
+      "kind": "character",
+      "id": "import_我和校_161d0a",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\import_我和校_161d0a\\card.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\characters\\import_我和校_161d0a.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "variables",
+      "id": "import_我和校_161d0a",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\import_我和校_161d0a\\variables.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\variables\\import_我和校_161d0a.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "worldbook",
+      "id": "import_我和校_161d0a_embedded",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\import_我和校_161d0a\\card.json#character_book",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\worldbooks\\import_我和校_161d0a_embedded.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "worldbook",
+      "id": "import_我和校_161d0a_main",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\import_我和校_161d0a\\worldbooks\\main.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\worldbooks\\import_我和校_161d0a_main.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "asset",
+      "id": "import_我和校_161d0a/import_我和校_161d0a.png",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\import_我和校_161d0a\\import_我和校_161d0a.png",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\assets\\characters\\import_我和校_161d0a\\import_我和校_161d0a.png",
+      "status": "parsed"
+    },
+    {
+      "kind": "character",
+      "id": "meihua",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\meihua\\card.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\characters\\meihua.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "variables",
+      "id": "meihua",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\meihua\\variables.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\variables\\meihua.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "worldbook",
+      "id": "meihua_embedded",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\meihua\\card.json#character_book",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\worldbooks\\meihua_embedded.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "worldbook",
+      "id": "meihua_main",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\meihua\\worldbooks\\main.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\worldbooks\\meihua_main.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "asset",
+      "id": "meihua/avatar.png",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\meihua\\avatar.png",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\assets\\characters\\meihua\\avatar.png",
+      "status": "parsed"
+    },
+    {
+      "kind": "character",
+      "id": "少年阿宾",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\少年阿宾\\card.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\characters\\少年阿宾.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "variables",
+      "id": "少年阿宾",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\少年阿宾\\variables.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\variables\\少年阿宾.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "worldbook",
+      "id": "少年阿宾_embedded",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\少年阿宾\\card.json#character_book",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\worldbooks\\少年阿宾_embedded.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "worldbook",
+      "id": "少年阿宾_main",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\少年阿宾\\worldbooks\\main.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\worldbooks\\少年阿宾_main.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "worldbook",
+      "id": "少年阿宾_播大冒险",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\少年阿宾\\worldbooks\\播大冒险.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\worldbooks\\少年阿宾_播大冒险.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "asset",
+      "id": "少年阿宾/少年阿宾.png",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\角色卡\\少年阿宾\\少年阿宾.png",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\assets\\characters\\少年阿宾\\少年阿宾.png",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "TaverndeepSeek_GrayWill-0_45_3",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\TaverndeepSeek_GrayWill-0.45.3.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\TaverndeepSeek_GrayWill-0_45_3.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_Ashen_Bridge_灰烬之桥_-Ealis-v1_0",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\灰烬之桥\\【Ashen Bridge · 灰烬之桥】-Ealis-v1.0.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_Ashen_Bridge_灰烬之桥_-Ealis-v1_0.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_基础功能_用户输入添加tag_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\烟痕预设\\【基础功能】用户输入添加tag (1).json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_基础功能_移除大小思维链和免责声明_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\烟痕预设\\【基础功能】移除大小思维链和免责声明 (1).json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_小剧场功能_不开摘要情况下开_不发送小剧场",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\烟痕预设\\【小剧场功能】[不开摘要情况下开]不发送小剧场.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_摘要功能_不发送_5楼以上除摘要外文本_2_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\烟痕预设\\【摘要功能】[不发送]5楼以上除摘要外文本 (2).json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_摘要功能_不发送_5楼以下摘要文本_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\烟痕预设\\【摘要功能】[不发送]5楼以下摘要文本 (1).json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_摘要功能_不发送_以前的用户输入_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\烟痕预设\\【摘要功能】[不发送]以前的用户输入 (1).json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "十三号残片_烟痕_1_5-_露比嘟嘟哒_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\烟痕预设\\十三号残片[烟痕] 1.5-『@露比嘟嘟哒』.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\十三号残片_烟痕_1_5-_露比嘟嘟哒_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "十三号残片_烟痕_1_51-_嘟嘟哒_1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\烟痕预设\\十三号残片[烟痕] 1.51-『@嘟嘟哒』1.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\十三号残片_烟痕_1_51-_嘟嘟哒_1.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_LENI_V1_2_2克劳德变量版本",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\调酒师克劳德改\\【LENI】V1.2.2克劳德变量版本.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_LENI_V1_2_2克劳德变量版本.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_LENI_1_5",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\调酒师1.5\\【LENI】1.5.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_LENI_1_5.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "这回真不改了喵",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\调酒师1.5\\这回真不改了喵.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_LENI_轻量版",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\调酒师轻量版\\【LENI】轻量版.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_LENI_轻量版.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "正则合集",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\调酒师轻量版\\正则合集.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "蛛网1_5正则包",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\命运蛛网v2.6.3（适配2.5）\\正则\\蛛网1.5正则包.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "蛛网正则包1_5_角色卡版_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\命运蛛网v2.6.3（适配2.5）\\正则\\蛛网正则包1.5(角色卡版).json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "命运蛛网v2_6_3",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\命运蛛网v2.6.3（适配2.5）\\预设\\命运蛛网v2.6.3.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\命运蛛网v2_6_3.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_哈基米链折叠0_3",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\哈茉莉v0.42（最终版）\\正则\\【茉莉】哈基米链折叠0_3.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_截断免责隐藏",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\哈茉莉v0.42（最终版）\\正则\\【茉莉】截断免责隐藏.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_捕获用户输入",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\哈茉莉v0.42（最终版）\\正则\\【茉莉】捕获用户输入.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_隐藏前文内容0_20",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\哈茉莉v0.42（最终版）\\正则\\【茉莉】隐藏前文内容0_20.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_隐藏随机剧场0_20",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\哈茉莉v0.42（最终版）\\正则\\【茉莉】隐藏随机剧场0_20.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_Gemini_Molly_Manuscript_0_42_mini",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\哈茉莉v0.42（最终版）\\预设\\【茉莉】[Gemini]Molly Manuscript_0.42_mini.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_茉莉_Gemini_Molly_Manuscript_0_42_mini.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_象牙塔_251121_正则-多合一版",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\正则 酒馆1.13版本以上选择\\【象牙塔（251121）】正则-多合一版.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_MoM_象牙塔_回声象牙塔_0_1_0_Ver_电波系_251121_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\预设\\【MoM】【象牙塔】回声象牙塔 0.1.0 Ver @电波系（251121）.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_MoM_象牙塔_回声象牙塔_0_1_0_Ver_电波系_251121_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_象牙塔_251121_正则-多合一版",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\正则 酒馆1.13版本以上选择\\【象牙塔（251121）】正则-多合一版.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_MoM_象牙塔_回声象牙塔_0_3_5_Ver_电波系_251124_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\预设v0.3.5\\【MoM】【象牙塔】回声象牙塔 0.3.5 Ver @电波系（251124）.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_MoM_象牙塔_回声象牙塔_0_3_5_Ver_电波系_251124_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_象牙塔_251203_正则-多合一版",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.13以上选择\\【象牙塔（251203）】正则-多合一版.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_MoM_象牙塔_象牙塔_1_0_0_Ver_电波系_251203_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\预设v1.0\\【MoM】【象牙塔】象牙塔 1.0.0 Ver @电波系（251203）.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_MoM_象牙塔_象牙塔_1_0_0_Ver_电波系_251203_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "251213-",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\多合一版（二选一）\\251213-.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "MoM_1_1_0_Ver_251213",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\预设v1.1.0\\MoM_1.1.0_Ver_251213.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\MoM_1_1_0_Ver_251213.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_象牙塔_251213-02_正则-多合一版",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-多合一版.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_MoM_象牙塔_1_2_1_Ver_电波系_251223_关可选_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\预设v1.2.1（最新）\\【MoM】象牙塔 1.2.1 Ver @电波系（251223）（关可选）.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_MoM_象牙塔_1_2_1_Ver_电波系_251223_关可选_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_MoM_象牙塔_1_2_1_Ver_电波系_251223_开可选_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\预设v1.2.1（最新）\\【MoM】象牙塔 1.2.1 Ver @电波系（251223）（开可选）.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_MoM_象牙塔_1_2_1_Ver_电波系_251223_开可选_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "0628摘要美化默认电波版_ฅ_ω_ฅ_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小n同人女v2.8（bl专设）\\正则\\0628摘要美化默认电波版(ฅ´ω`ฅ).json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_mom_5楼外伏笔不发送_0628_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小n同人女v2.8（bl专设）\\正则\\【mom】5楼外伏笔不发送(0628).json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_mom_5楼外只发送摘要和角色表_0628_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小n同人女v2.8（bl专设）\\正则\\【mom】5楼外只发送摘要和角色表(0628).json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_mom_不发送小剧场_0628_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小n同人女v2.8（bl专设）\\正则\\【mom】不发送小剧场(0628).json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_mom_只发送最后选项_0628_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小n同人女v2.8（bl专设）\\正则\\【mom】只发送最后选项(0628).json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_mom_清除多余内容_0705_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小n同人女v2.8（bl专设）\\正则\\【mom】清除多余内容(0705).json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_mom_隐藏关系图_0628_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小n同人女v2.8（bl专设）\\正则\\【mom】隐藏关系图(0628).json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "去除历史用户消息_可选_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小n同人女v2.8（bl专设）\\正则\\去除历史用户消息(可选).json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_只开1个_0708喵喵选项_不发送可修改",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小n同人女v2.8（bl专设）\\正则\\（只开1个）0708喵喵选项_不发送可修改.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_只开1个_0708喵喵选项美化_极简粉蓝",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小n同人女v2.8（bl专设）\\正则\\（只开1个）0708喵喵选项美化_极简粉蓝.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_MoM_小n同人女V2_8",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小n同人女v2.8（bl专设）\\预设\\【MoM】小n同人女V2.8.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_MoM_小n同人女V2_8.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "图书馆好感度系统3_0_新_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小图书馆v2.2\\世界书\\图书馆好感度系统3.0（新）.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_小图书馆_2_2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小图书馆v2.2\\预设\\小图书馆\\【小图书馆】2.2.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_小图书馆_2_2.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "小图书馆-表情包世界书",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小狗之神v1.31\\世界书\\小图书馆-表情包世界书.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_小狗之神_-_2_移除思维链",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小狗之神v1.31\\正则\\【小狗之神】-（2）移除思维链.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_小狗之神_-重制版v1_31",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小狗之神v1.31\\预设\\【小狗之神】-重制版v1.31.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_小狗之神_-重制版v1_31.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_Phantasm_v1_74",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\v1.74\\【Phantasm】v1.74.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_Phantasm_v1_74.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_Phantasm_v1_81",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\预设v1.81（最新）\\【Phantasm】v1.81.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_Phantasm_v1_81.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_MoM_弥赛亚1_9",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\弥赛亚v2.1\\v1.9\\预设v1.9\\【MoM】弥赛亚1.9.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_MoM_弥赛亚1_9.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_MoM_弥赛亚2_0测试",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\弥赛亚v2.1\\v2.0\\预设v2.0\\【MoM】弥赛亚2.0测试.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_MoM_弥赛亚2_0测试.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_MoM_弥赛亚2_1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\弥赛亚v2.1\\预设v2.1（最新）\\[MoM]弥赛亚2.1.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_MoM_弥赛亚2_1.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "打工喵_v_1_9",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\v1.9\\预设v1.9\\打工喵 v_1.9.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\打工喵_v_1_9.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_打工喵_v_2_0",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\v2.0\\预设v2.0\\💎打工喵 v_2.0.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_打工喵_v_2_0.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "打工喵_减肥版1_0",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\打工喵减肥版v1.0\\预设\\打工喵 减肥版1.0.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\打工喵_减肥版1_0.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "打工喵_v_2_1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\预设v2.1 适配2.5pro版（最新）\\打工喵 v_2.1.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\打工喵_v_2_1.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "打工喵_减肥版",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\预设v2.1 适配3.0版（最新）\\打工喵 减肥版.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\打工喵_减肥版.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "0927MoM正则优化版-多合一版本_需要新版酒馆_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v2.9\\正则v5.29\\0927MoM正则优化版-多合一版本（需要新版酒馆）.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_MoM_果实5_29丨喵喵电波_KKM_YUKI_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v2.9\\预设v5.29\\【MoM】果实5.29丨喵喵电波@KKM@YUKI (1).json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_MoM_果实5_29丨喵喵电波_KKM_YUKI_1_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "果实V5_3正则合集",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\多合一版本 （二选一）\\果实V5.3正则合集.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_MoM_果实5_3丨Gemini2_5丨喵喵电波_KKM_YUKI_2_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\预设v5.3\\适配2.5版\\【MoM】果实5.3丨Gemini2.5丨喵喵电波@KKM@YUKI (2).json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_MoM_果实5_3丨Gemini2_5丨喵喵电波_KKM_YUKI_2_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_MoM_果实5_3丨喵喵电波_KKM_YUKI-2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\预设v5.3\\适配3.0版\\【MoM】果实5.3丨喵喵电波@KKM@YUKI-2.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_MoM_果实5_3丨喵喵电波_KKM_YUKI-2.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "果实V5_3正则多合一版本1124",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\多合一版\\果实V5.3正则多合一版本1124.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_MoM_果实5_31丨喵喵电波_KKM_YUKI_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\预设v5.31\\【MoM】果实5.31丨喵喵电波@KKM@YUKI (1).json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_MoM_果实5_31丨喵喵电波_KKM_YUKI_1_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "果实V5_3正则多合一版本1124",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\多合一版\\果实V5.3正则多合一版本1124.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "MoMV5_32KKMYUKI",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\预设v5.32（最新）\\MoMV5.32KKMYUKI.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\MoMV5_32KKMYUKI.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "梦中身2_5_Claude_披萨香肠小猫卷",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\预设\\梦中身2.5(Claude)@披萨香肠小猫卷.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\梦中身2_5_Claude_披萨香肠小猫卷.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "3_0",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\预设v3.0\\3.0.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\3_0.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_Janus_灵魂典藏馆_5_4",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\灵魂典藏馆v5.4\\预设（酒馆最新版本自带正则）\\【Janus】灵魂典藏馆_5.4.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_Janus_灵魂典藏馆_5_4.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_留光_Aria-gemini预设-v1_2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\留光v1.7\\预设1.2\\【留光】Aria-gemini预设-v1.2.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_留光_Aria-gemini预设-v1_2.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_留光_Aria-gemini预设-v1_4",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\留光v1.7\\预设1.4\\【留光】Aria-gemini预设-v1.4.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_留光_Aria-gemini预设-v1_4.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_留光_Aria-gemini预设-v1_6",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\留光v1.7\\预设v1.6\\【留光】Aria-gemini预设-v1.6.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_留光_Aria-gemini预设-v1_6.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_留光_Aria-gemini预设-v1_7",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\留光v1.7\\预设v1.7（最新）\\【留光】Aria-gemini预设-v1.7.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_留光_Aria-gemini预设-v1_7.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "索多玛_正则卡",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\V1.1.2\\正则卡（导入角色卡，将局部正则移至全局）\\索多玛⌖正则卡.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_索多玛_Peccadex_V1_1_2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\V1.1.2\\预设1.1.2\\【索多玛】Peccadex†V1.1.2.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_索多玛_Peccadex_V1_1_2.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "索多玛_正则卡",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\V1.2.3\\正则卡（导入角色卡，将局部正则移至全局）\\索多玛⌖正则卡.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_索多玛_Peccadex_V1_2_3",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\V1.2.3\\预设v1.2.3\\【索多玛】Peccadex†V1.2.3.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_索多玛_Peccadex_V1_2_3.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "MoM_0927正则_多合一版-需要最新酒馆_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\正则v1.2.4 适配3.0版（最新）\\MoM版（二选一）\\MoM 0927正则（多合一版-需要最新酒馆）.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "本体正则",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\正则v1.2.4 适配3.0版（最新）\\皇帝版（二选一）\\本体正则.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_MoM_索多玛_Peccadex_V1_2_4",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\预设v1.2.4 适配3.0版（最新）\\MoM版（二选一）\\【MoM】索多玛·Peccadex†V1.2.4.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_MoM_索多玛_Peccadex_V1_2_4.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_索多玛_Peccadex_V1_2_4",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\预设v1.2.4 适配3.0版（最新）\\皇帝版（二选一）\\【索多玛】Peccadex†V1.2.4.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_索多玛_Peccadex_V1_2_4.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_截断免责隐藏0_4",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\茉莉文集v0.521\\v0.51\\正则+正则卡v0.51\\【茉莉】截断免责隐藏0_4.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_茉莉文集_0_051ver",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\茉莉文集v0.521\\v0.51\\预设v0.51\\【茉莉】《茉莉文集》0.051ver.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_茉莉_茉莉文集_0_051ver.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_哈基米链折叠0_3",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\茉莉文集v0.521\\正则+正则卡v0.521（最新）\\【茉莉】哈基米链折叠0_3.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_思考内容折叠0_2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\茉莉文集v0.521\\正则+正则卡v0.521（最新）\\【茉莉】思考内容折叠0_2.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_截断免责隐藏0_4",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\茉莉文集v0.521\\正则+正则卡v0.521（最新）\\【茉莉】截断免责隐藏0_4.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_捕获用户输入",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\茉莉文集v0.521\\正则+正则卡v0.521（最新）\\【茉莉】捕获用户输入.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_穿甲思维折叠0_2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\茉莉文集v0.521\\正则+正则卡v0.521（最新）\\【茉莉】穿甲思维折叠0_2.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_隐藏前文内容0_20",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\茉莉文集v0.521\\正则+正则卡v0.521（最新）\\【茉莉】隐藏前文内容0_20.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_隐藏随机剧场",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\茉莉文集v0.521\\正则+正则卡v0.521（最新）\\【茉莉】隐藏随机剧场.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_茉莉_茉莉文集_0_0521ver_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\茉莉文集v0.521\\预设v0.521（最新）\\【茉莉】《茉莉文集》0.0521ver (1).json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_茉莉_茉莉文集_0_0521ver_1_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_行间_小说家Yona_v1_6",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\行间v1.6\\预设\\【行间】小说家Yona v1.6.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_行间_小说家Yona_v1_6.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_过境_独立记者-claude-v1_2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\过境v1.7＆Claude适配\\Claude适配版\\【过境】独立记者-claude-v1.2.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_过境_独立记者-claude-v1_2.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_过境_独立记者-v1_7",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\过境v1.7＆Claude适配\\Gemini适配版\\【过境】独立记者-v1.7.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_过境_独立记者-v1_7.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_过境_独立记者-v1_52",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\过境v1.7＆Claude适配\\v1.52\\【过境】独立记者-v1.52.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_过境_独立记者-v1_52.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "𝕿𝖍𝖊_𝕾𝖆𝖇𝖇𝖆𝖙𝖍2_5pro_安息日的个人演出show_1_25_50_byShadow_MOM_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\125【MOM】shaodw\\𝕿𝖍𝖊 𝕾𝖆𝖇𝖇𝖆𝖙𝖍2.5pro💀安息日的个人演出show!!1.25(50)byShadow【MOM】 (1).json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\𝕿𝖍𝖊_𝕾𝖆𝖇𝖇𝖆𝖙𝖍2_5pro_安息日的个人演出show_1_25_50_byShadow_MOM_1_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "𝕿𝖍𝖊_𝕾𝖆𝖇𝖇𝖆𝖙𝖍_3_安息日的个人演出show_1_1_25_1月25日_byshadow_MOM_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\125【MOM】shaodw\\𝕿𝖍𝖊 𝕾𝖆𝖇𝖇𝖆𝖙𝖍[3]💀安息日的个人演出show!!1.1.25(1月25日)byshadow【MOM】.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\𝕿𝖍𝖊_𝕾𝖆𝖇𝖇𝖆𝖙𝖍_3_安息日的个人演出show_1_1_25_1月25日_byshadow_MOM_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "𝕿𝖍𝖊_𝕾𝖆𝖇𝖇𝖆𝖙𝖍_安息日_个人演出show_短RP版_0_1_1221_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\125【MOM】shaodw\\𝕿𝖍𝖊 𝕾𝖆𝖇𝖇𝖆𝖙𝖍💀【安息日】个人演出show!!【短RP版】0.1【1221】.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\𝕿𝖍𝖊_𝕾𝖆𝖇𝖇𝖆𝖙𝖍_安息日_个人演出show_短RP版_0_1_1221_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "𝕿𝖍𝖊_𝕾𝖆𝖇𝖇𝖆𝖙𝖍2_5pro_安息日的个人演出show_1_25_50_byShadow_MOM_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\安息日\\125【MOM】shaodw\\𝕿𝖍𝖊 𝕾𝖆𝖇𝖇𝖆𝖙𝖍2.5pro💀安息日的个人演出show!!1.25(50)byShadow【MOM】 (1).json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\𝕿𝖍𝖊_𝕾𝖆𝖇𝖇𝖆𝖙𝖍2_5pro_安息日的个人演出show_1_25_50_byShadow_MOM_1_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "𝕿𝖍𝖊_𝕾𝖆𝖇𝖇𝖆𝖙𝖍_3_安息日的个人演出show_1_1_25_1月25日_byshadow_MOM_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\安息日\\125【MOM】shaodw\\𝕿𝖍𝖊 𝕾𝖆𝖇𝖇𝖆𝖙𝖍[3]💀安息日的个人演出show!!1.1.25(1月25日)byshadow【MOM】.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\𝕿𝖍𝖊_𝕾𝖆𝖇𝖇𝖆𝖙𝖍_3_安息日的个人演出show_1_1_25_1月25日_byshadow_MOM_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "𝕿𝖍𝖊_𝕾𝖆𝖇𝖇𝖆𝖙𝖍_安息日_个人演出show_短RP版_0_1_1221_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\安息日\\125【MOM】shaodw\\𝕿𝖍𝖊 𝕾𝖆𝖇𝖇𝖆𝖙𝖍💀【安息日】个人演出show!!【短RP版】0.1【1221】.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\𝕿𝖍𝖊_𝕾𝖆𝖇𝖇𝖆𝖙𝖍_安息日_个人演出show_短RP版_0_1_1221_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_Puppy_-_1_添加tag",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\小狗之神6.4\\【Puppy】-（1）添加tag.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_Puppy_-_2_移除思维链",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\小狗之神6.4\\【Puppy】-（2）移除思维链.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_Puppy_-_3_保留4层正文",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\小狗之神6.4\\【Puppy】-（3）保留4层正文.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_Puppy_-_4_不发送剧场",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\小狗之神6.4\\【Puppy】-（4）不发送剧场.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_Puppy_-_5_不发送代替用户回复",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\小狗之神6.4\\【Puppy】-（5）不发送代替用户回复.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_Puppy_小狗之神-6_4-冬日拥抱",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\小狗之神6.4\\【Puppy】小狗之神-6.4-冬日拥抱.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_Puppy_小狗之神-6_4-冬日拥抱.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "诸神黄昏",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\诸神黄昏\\诸神黄昏.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\诸神黄昏.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "象牙塔正则_260117_-多合一版",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\象牙塔2.0\\【0117打包需解压】象牙塔 2.0.0 Ver @电波系\\配套正则（导入预设时会自带，如果绑定失败再单独导入）\\象牙塔正则（260117）-多合一版.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_关可选_MoM_象牙塔_2_0_0_Ver_电波系_260117_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\象牙塔2.0\\【0117打包需解压】象牙塔 2.0.0 Ver @电波系\\预设本体\\（关可选）【MoM】象牙塔 2.0.0 Ver @电波系（260117）.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_关可选_MoM_象牙塔_2_0_0_Ver_电波系_260117_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_开可选_MoM_象牙塔_2_0_0_Ver_电波系_260117_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\象牙塔2.0\\【0117打包需解压】象牙塔 2.0.0 Ver @电波系\\预设本体\\（开可选）【MoM】象牙塔 2.0.0 Ver @电波系（260117）.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_开可选_MoM_象牙塔_2_0_0_Ver_电波系_260117_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "酒馆助手脚本-_SoliUmbra_预设内置正则_v2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设3\\恒序\\01-v1.2\\恒·序v1.2实验版（先解压再导入）\\酒馆助手脚本（预设导入自带，如果没有再单独导入）\\酒馆助手脚本-【SoliUmbra】预设内置正则 v2.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "酒馆助手脚本-压缩相邻消息_让_AI_对内容理解更连贯-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设3\\恒序\\01-v1.2\\恒·序v1.2实验版（先解压再导入）\\酒馆助手脚本（预设导入自带，如果没有再单独导入）\\酒馆助手脚本-压缩相邻消息 让 AI 对内容理解更连贯-1.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "酒馆助手脚本-预设防误触",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设3\\恒序\\01-v1.2\\恒·序v1.2实验版（先解压再导入）\\酒馆助手脚本（预设导入自带，如果没有再单独导入）\\酒馆助手脚本-预设防误触.json",
+      "status": "skipped",
+      "message": "no prompt entries"
+    },
+    {
+      "kind": "preset",
+      "id": "_恒_序_lite实验版v1_2_by_噤蝉若寒",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设3\\恒序\\01-v1.2\\恒·序v1.2实验版（先解压再导入）\\预设v1.2本体\\【恒·序】lite实验版v1.2—by 噤蝉若寒.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_恒_序_lite实验版v1_2_by_噤蝉若寒.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_恒_序_实验版v1_2_by_噤蝉若寒",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设3\\恒序\\01-v1.2\\恒·序v1.2实验版（先解压再导入）\\预设v1.2本体\\【恒·序】实验版v1.2—by 噤蝉若寒.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_恒_序_实验版v1_2_by_噤蝉若寒.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "Izumi_0407_1__优化版_测试",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\预设\\Izumi 0407 (1)_优化版 测试.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\Izumi_0407_1__优化版_测试.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "_DarkSide-Cacher_v1_0",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\预设\\【DarkSide-Cacher】v1.0.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\_DarkSide-Cacher_v1_0.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "双人成行_V4_5不测试会不会炸呢_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\预设\\双人成行 V4.5不测试会不会炸呢？.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\双人成行_V4_5不测试会不会炸呢_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "preset",
+      "id": "梦境思客V2-0427",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\预设\\梦境思客V2-0427.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\presets\\梦境思客V2-0427.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "这回真不改了喵",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\web-frontend\\regex\\这回真不改了喵.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\这回真不改了喵.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_灰烬之桥_-逗号替换",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\灰烬之桥\\regex-【灰烬之桥】-逗号替换.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_灰烬之桥_-_1_添加tag",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\灰烬之桥\\regex-【灰烬之桥】-（1）添加tag.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_灰烬之桥_-_2_移除思维链",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\灰烬之桥\\regex-【灰烬之桥】-（2）移除思维链.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_灰烬之桥_-_3_保留4层正文",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\灰烬之桥\\regex-【灰烬之桥】-（3）保留4层正文.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_灰烬之桥_-_4_不发送剧场",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\灰烬之桥\\regex-【灰烬之桥】-（4）不发送剧场.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_灰烬之桥_-_5选开_不发送5楼之前用户消息",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\灰烬之桥\\regex-【灰烬之桥】-（5选开）不发送5楼之前用户消息.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_灰烬之桥_-_6_对话模式表情包",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\灰烬之桥\\regex-【灰烬之桥】-（6）对话模式表情包.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_灰烬之桥_-_7选开_只发送最新用户输入",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\灰烬之桥\\regex-【灰烬之桥】-（7选开）只发送最新用户输入.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-5楼外仅保留摘要",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\调酒师克劳德改\\regex-5楼外仅保留摘要.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_4__必要_去除杂项",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\调酒师克劳德改\\regex-【phantasm】4_[必要]去除杂项.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-去除原生思维链",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\调酒师克劳德改\\regex-去除原生思维链.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-思维链美化",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\调酒师克劳德改\\regex-思维链美化.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-摘要美化-浅蓝_3_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\调酒师克劳德改\\regex-摘要美化-浅蓝 (3).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-用户消息包裹_2_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\调酒师克劳德改\\regex-用户消息包裹 (2).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-隐藏小剧场",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\小克预设\\调酒师克劳德改\\regex-隐藏小剧场.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "正则合集",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\调酒师轻量版\\正则合集.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\正则合集.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "蛛网1_5正则包",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\命运蛛网v2.6.3（适配2.5）\\正则\\蛛网1.5正则包.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\蛛网1_5正则包.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "蛛网正则包1_5_角色卡版_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\命运蛛网v2.6.3（适配2.5）\\正则\\蛛网正则包1.5(角色卡版).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "回声象牙塔_QR_251121_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\快速回复\\回声象牙塔 QR（251121）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_1_清除多余内容_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-【mom】[1]清除多余内容（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_2_8楼外只发送摘要和角色表_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-【mom】[2]8楼外只发送摘要和角色表（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_3_5楼外伏笔不发送给ai_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-【mom】[3]5楼外伏笔不发送给ai（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_4_极光小剧场修正vh_0903_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-【mom】[4]极光小剧场修正vh（0903）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_象牙塔_不发送多余内容_1119_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-【象牙塔】不发送多余内容（1119）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_象牙塔_心绪回响_1116___电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-【象牙塔】心绪回响（1116）_@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-摘要美化_1118_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-象牙塔可选-摘要美化（1118）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-文字剧场美化_1117_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-象牙塔可选-文字剧场美化（1117）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-文末吐槽美化_1118_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-象牙塔可选-文末吐槽美化（1118）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-角色状态栏美化_1118_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-象牙塔可选-角色状态栏美化（1118）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-选项美化_1118_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-象牙塔可选-选项美化（1118）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-隐藏thinking_自动解析失败开启_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-象牙塔可选-隐藏thinking（自动解析失败开启）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "_象牙塔_251121_正则-多合一版",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.1.0\\正则 酒馆1.13版本以上选择\\【象牙塔（251121）】正则-多合一版.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\_象牙塔_251121_正则-多合一版.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_象牙塔_心绪回响_1123___电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\1121正则修复（替换掉正则包对应正则）\\regex-【象牙塔】心绪回响（1123）_@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-选项美化_1123_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\1121正则修复（替换掉正则包对应正则）\\regex-象牙塔可选-选项美化（1123）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "回声象牙塔_QR_251121_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\快速回复\\回声象牙塔 QR（251121）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_1_清除多余内容_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-【mom】[1]清除多余内容（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_2_8楼外只发送摘要和角色表_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-【mom】[2]8楼外只发送摘要和角色表（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_3_5楼外伏笔不发送给ai_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-【mom】[3]5楼外伏笔不发送给ai（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_4_极光小剧场修正vh_0903_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-【mom】[4]极光小剧场修正vh（0903）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_象牙塔_不发送多余内容_1119_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-【象牙塔】不发送多余内容（1119）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_象牙塔_心绪回响_1116___电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-【象牙塔】心绪回响（1116）_@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-摘要美化_1118_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-象牙塔可选-摘要美化（1118）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-文字剧场美化_1117_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-象牙塔可选-文字剧场美化（1117）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-文末吐槽美化_1118_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-象牙塔可选-文末吐槽美化（1118）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-角色状态栏美化_1118_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-象牙塔可选-角色状态栏美化（1118）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-选项美化_1118_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-象牙塔可选-选项美化（1118）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-隐藏thinking_自动解析失败开启_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\正则 酒馆1.12版本及以下选择\\【象牙塔（251121）】正则-压缩包版\\【象牙塔（251121）】正则-压缩包版\\regex-象牙塔可选-隐藏thinking（自动解析失败开启）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "_象牙塔_251121_正则-多合一版",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v0.3.5\\正则 酒馆1.13版本以上选择\\【象牙塔（251121）】正则-多合一版.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\_象牙塔_251121_正则-多合一版.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "回声象牙塔_QR_251203_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\快捷回复\\回声象牙塔 QR（251203）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-千早爱音的彩虹线条",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\美化正则补充（可选）\\regex-千早爱音的彩虹线条.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_1_清除多余内容_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.12及以下选择\\regex-【mom】[1]清除多余内容（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_2_8楼外只发送摘要和角色表_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.12及以下选择\\regex-【mom】[2]8楼外只发送摘要和角色表（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_3_5楼外伏笔不发送给ai_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.12及以下选择\\regex-【mom】[3]5楼外伏笔不发送给ai（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_4_极光小剧场修正vh_0903_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.12及以下选择\\regex-【mom】[4]极光小剧场修正vh（0903）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_象牙塔_不发送多余内容_1119_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.12及以下选择\\regex-【象牙塔】不发送多余内容（1119）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_象牙塔_心绪回响_1128___电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.12及以下选择\\regex-【象牙塔】心绪回响（1128）_@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-捕获用户输入_不读指令开_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.12及以下选择\\regex-象牙塔可选-捕获用户输入(不读指令开).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-摘要美化_1118_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.12及以下选择\\regex-象牙塔可选-摘要美化（1118）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-文字剧场美化_1117_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.12及以下选择\\regex-象牙塔可选-文字剧场美化（1117）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-文末吐槽美化_1118_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.12及以下选择\\regex-象牙塔可选-文末吐槽美化（1118）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-角色状态栏美化_1201_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.12及以下选择\\regex-象牙塔可选-角色状态栏美化（1201）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-选项美化_1123_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.12及以下选择\\regex-象牙塔可选-选项美化（1123）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-隐藏thinking_自动解析失败开启_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.12及以下选择\\regex-象牙塔可选-隐藏thinking（自动解析失败开启）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-顶部美化水蜜桃版_1115_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.12及以下选择\\regex-象牙塔可选-顶部美化水蜜桃版（1115）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "_象牙塔_251203_正则-多合一版",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.0\\正则包v1.0\\酒馆版本1.13以上选择\\【象牙塔（251203）】正则-多合一版.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\_象牙塔_251203_正则-多合一版.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "回声象牙塔_QR_251203_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\快捷回复\\回声象牙塔 QR（251203）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_1_清除多余内容_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-【mom】[1]清除多余内容（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_2_8楼外只发送摘要和角色表_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-【mom】[2]8楼外只发送摘要和角色表（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_3_5楼外伏笔不发送给ai_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-【mom】[3]5楼外伏笔不发送给ai（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_4_极光小剧场修正vh_0903_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-【mom】[4]极光小剧场修正vh（0903）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_5_不发送多余内容_1119_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-【mom】[5]不发送多余内容（1119）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-不发送以前的用户输入",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-象牙塔可选-不发送以前的用户输入.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-捕获用户输入_不读指令开_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-象牙塔可选-捕获用户输入(不读指令开).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-隐藏thinking_自动解析失败开启_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-象牙塔可选-隐藏thinking（自动解析失败开启）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-心绪回响_古风_1211___电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-象牙塔美化-心绪回响_古风（1211）_@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-心绪回响_通用_1204___电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-象牙塔美化-心绪回响_通用（1204）_@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-摘要美化_1118_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-象牙塔美化-摘要美化（1118）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-文字剧场美化_1117_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-象牙塔美化-文字剧场美化（1117）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-文末吐槽美化_1118_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-象牙塔美化-文末吐槽美化（1118）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-角色状态_古风_1212_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-象牙塔美化-角色状态_古风（1212）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-角色状态_手机_1204_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-象牙塔美化-角色状态_手机（1204）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-选项美化_1123_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-象牙塔美化-选项美化（1123）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-顶部美化水蜜桃版_1115_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\v1.1.0\\正则v1.1.0\\压缩包版（二选一）\\251203-\\【象牙塔（251203）】正则-压缩包版\\regex-象牙塔美化-顶部美化水蜜桃版（1115）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "象牙塔_QR_251222_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\快速回复（最新）\\象牙塔 QR（251222）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_5_不发送多余内容_1223_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【仅替换修正正则】\\regex-【mom】[5]不发送多余内容（1223）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-摘要美化_1223_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【仅替换修正正则】\\regex-象牙塔美化-摘要美化（1223）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_1_清除多余内容_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-【mom】[1]清除多余内容（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_2_8楼外只发送摘要和角色表_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-【mom】[2]8楼外只发送摘要和角色表（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_3_5楼外伏笔不发送给ai_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-【mom】[3]5楼外伏笔不发送给ai（0927）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_4_极光小剧场修正vh_0903_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-【mom】[4]极光小剧场修正vh（0903）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_5_不发送多余内容_1223_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-【mom】[5]不发送多余内容（1223）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-不发送以前的用户输入",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-象牙塔可选-不发送以前的用户输入.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-捕获用户输入_不读指令开_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-象牙塔可选-捕获用户输入(不读指令开).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔可选-隐藏thinking_自动解析失败开启_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-象牙塔可选-隐藏thinking（自动解析失败开启）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-心绪回响_古风_1211___电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-象牙塔美化-心绪回响_古风（1211）_@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-心绪回响_通用_1204___电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-象牙塔美化-心绪回响_通用（1204）_@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-摘要美化_1223_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-象牙塔美化-摘要美化（1223）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-文字剧场美化_1117_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-象牙塔美化-文字剧场美化（1117）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-文末吐槽美化_1118_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-象牙塔美化-文末吐槽美化（1118）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-角色状态_古风_1222_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-象牙塔美化-角色状态_古风（1222）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-角色状态_手机_1204_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-象牙塔美化-角色状态_手机（1204）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-象牙塔美化-选项美化_1123_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-压缩包版\\regex-象牙塔美化-选项美化（1123）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "_象牙塔_251213-02_正则-多合一版",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\回声象牙塔v1.2.1\\正则v1.2.1（最新）\\【象牙塔（251213-02）】正则-多合一版.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\_象牙塔_251213-02_正则-多合一版.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "大总结_剧情QR_MoM_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小n同人女v2.8（bl专设）\\QR\\大总结+剧情QR(MoM).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-小图书馆-_1_添加tag",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小图书馆v2.2\\正则\\正则\\regex-小图书馆-（1）添加tag.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-小图书馆-_2_移除思维链",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小图书馆v2.2\\正则\\正则\\regex-小图书馆-（2）移除思维链.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-小图书馆-_3_保留2层正文",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小图书馆v2.2\\正则\\正则\\regex-小图书馆-（3）保留2层正文.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-小图书馆-_4_不发送剧场",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小图书馆v2.2\\正则\\正则\\regex-小图书馆-（4）不发送剧场.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-小图书馆-_5_不发送5楼之前用户消息",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小图书馆v2.2\\正则\\正则\\regex-小图书馆-（5）不发送5楼之前用户消息.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-小图书馆-_6_去注释_思考_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小图书馆v2.2\\正则\\正则\\regex-小图书馆-（6）去注释（思考）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-小图书馆-_7_去注释_抢话_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小图书馆v2.2\\正则\\正则\\regex-小图书馆-（7）去注释（抢话）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-小图书馆-_8选开_只发送最新用户输入",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小图书馆v2.2\\正则\\正则\\regex-小图书馆-（8选开）只发送最新用户输入.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_小狗之神_-_1_添加tag",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小狗之神v1.31\\正则\\regex-【小狗之神】-（1）添加tag.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_小狗之神_-_3_保留4层正文",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小狗之神v1.31\\正则\\regex-【小狗之神】-（3）保留4层正文.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_小狗之神_-_4_不发送剧场",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小狗之神v1.31\\正则\\regex-【小狗之神】-（4）不发送剧场.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_小狗之神_-_5_不发送5楼之前用户消息",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小狗之神v1.31\\正则\\regex-【小狗之神】-（5）不发送5楼之前用户消息.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_小狗之神_-_6_对话模式表情包",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小狗之神v1.31\\正则\\regex-【小狗之神】-（6）对话模式表情包.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_小狗之神_-_7选开_只发送最新用户输入",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小狗之神v1.31\\正则\\regex-【小狗之神】-（7选开）只发送最新用户输入.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_小狗之神_-_8_不发送故事走向",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\小狗之神v1.31\\正则\\regex-【小狗之神】-（8）不发送故事走向.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_10_不发送八楼以下摘要",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\v1.74\\正则v1.74\\regex-【phantasm】10_不发送八楼以下摘要.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_12_不发送选项_幕后故事",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\v1.74\\正则v1.74\\regex-【phantasm】12_不发送选项&幕后故事.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_1__必要_隐藏正文前内容",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\v1.74\\正则v1.74\\regex-【phantasm】1_(必要)隐藏正文前内容.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_3__必要_最新user输入加tag",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\v1.74\\正则v1.74\\regex-【phantasm】3_(必要)最新user输入加tag.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_4__必要_去除杂项",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\v1.74\\正则v1.74\\regex-【phantasm】4_(必要)去除杂项.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_5__防外审用_去除敏感标签",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\v1.74\\正则v1.74\\regex-【phantasm】5_(防外审用)去除敏感标签.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_6_叙事系统_折叠_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\v1.74\\正则v1.74\\regex-【phantasm】6_叙事系统(折叠).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_7_叙事系统_移除_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\v1.74\\正则v1.74\\regex-【phantasm】7_叙事系统(移除).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_8_摘要_折叠_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\v1.74\\正则v1.74\\regex-【phantasm】8_摘要(折叠).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_9_八楼以上仅发送摘要",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\v1.74\\正则v1.74\\regex-【phantasm】9_八楼以上仅发送摘要.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_11__浅色美化_可点击选项",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\v1.74\\正则v1.74\\regex-［phantasm］11_(浅色美化)可点击选项.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_11_选项_折叠_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\v1.74\\正则v1.74\\regex-［phantasm］11_选项(折叠).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_2__扩写用_不发送过往user输入",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\v1.74\\正则v1.74\\regex-［phantasm］2_(扩写用)不发送过往user输入.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_10_不发送八楼以下摘要",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-【phantasm】10_不发送八楼以下摘要.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_12_不发送选项_幕后故事",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-【phantasm】12_不发送选项&幕后故事.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_1__必要_隐藏正文前内容",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-【phantasm】1_(必要)隐藏正文前内容.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_3__必要_最新user输入加tag",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-【phantasm】3_(必要)最新user输入加tag.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_4__必要_去除杂项",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-【phantasm】4_(必要)去除杂项.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_5__防外审用_去除敏感标签",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-【phantasm】5_(防外审用)去除敏感标签.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_6_叙事系统_折叠_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-【phantasm】6_叙事系统(折叠).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_6_5_备忘录_折叠_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-【phantasm】6·5_备忘录(折叠).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_7_移除叙事系统_备忘录",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-【phantasm】7_移除叙事系统&备忘录.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_8_摘要_折叠_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-【phantasm】8_摘要(折叠).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_9_八楼以上仅发送摘要",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-【phantasm】9_八楼以上仅发送摘要.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_11__浅色美化_可点击选项",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-［phantasm］11_(浅色美化)可点击选项.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_11__深色美化_可点击选项",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-［phantasm］11_(深色美化)可点击选项.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_11_选项_折叠_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-［phantasm］11_选项(折叠).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_phantasm_2__扩写用_不发送过往user输入",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\幻象织机v1.81\\正则v1.81（最新）\\regex-［phantasm］2_(扩写用)不发送过往user输入.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-正则包一键导入",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\弥赛亚v2.1\\v1.9\\正则v1.9\\regex-正则包一键导入.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\regex-正则包一键导入.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-正则包一键导入",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\弥赛亚v2.1\\v2.0\\正则v2.0\\regex-正则包一键导入.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\regex-正则包一键导入.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-添加input",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\弥赛亚v2.1\\v2.0\\正则v2.0\\regex-添加input.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-隐藏input",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\弥赛亚v2.1\\v2.0\\正则v2.0\\regex-隐藏input.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "_MoM_大总结_大纲_剧情QR_0927",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\弥赛亚v2.1\\快捷回复\\【MoM】大总结 大纲 剧情QR 0927.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-弥赛亚-顶部状态栏",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\弥赛亚v2.1\\正则v2.1（最新）\\regex-弥赛亚-顶部状态栏.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-添加input",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\弥赛亚v2.1\\正则v2.1（最新）\\选开（不读用户输入时开启）\\regex-添加input.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-隐藏input",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\弥赛亚v2.1\\正则v2.1（最新）\\选开（不读用户输入时开启）\\regex-隐藏input.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_不发送用户消息",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\v1.9\\正则v1.9\\regex-【打工喵】不发送用户消息.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_仅发送摘要",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\v1.9\\正则v1.9\\regex-【打工喵】仅发送摘要.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_去除思维链",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\v1.9\\正则v1.9\\regex-【打工喵】去除思维链.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_摘要必开",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\v1.9\\正则v1.9\\regex-【打工喵】摘要必开.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_替换用户消息",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\v1.9\\正则v1.9\\regex-【打工喵】替换用户消息.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_不发送用户消息",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\v2.0\\正则v2.0\\regex-【打工喵】不发送用户消息.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_仅发送摘要",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\v2.0\\正则v2.0\\regex-【打工喵】仅发送摘要.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_去除思维链",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\v2.0\\正则v2.0\\regex-【打工喵】去除思维链.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_摘要必开",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\v2.0\\正则v2.0\\regex-【打工喵】摘要必开.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_替换用户消息",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\v2.0\\正则v2.0\\regex-【打工喵】替换用户消息.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_不发送用户消息",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\打工喵减肥版v1.0\\正则\\regex-【打工喵】不发送用户消息.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_仅发送摘要",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\打工喵减肥版v1.0\\正则\\regex-【打工喵】仅发送摘要.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_去除思维链",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\打工喵减肥版v1.0\\正则\\regex-【打工喵】去除思维链.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_摘要必开",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\打工喵减肥版v1.0\\正则\\regex-【打工喵】摘要必开.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_替换用户消息",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\打工喵减肥版v1.0\\正则\\regex-【打工喵】替换用户消息.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_不发送用户消息",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\正则v2.1 通用（最新）\\regex-【打工喵】不发送用户消息.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_仅发送摘要",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\正则v2.1 通用（最新）\\regex-【打工喵】仅发送摘要.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_去除思维链",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\正则v2.1 通用（最新）\\regex-【打工喵】去除思维链.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_摘要必开",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\正则v2.1 通用（最新）\\regex-【打工喵】摘要必开.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_打工喵_替换用户消息",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\打工喵v2.1+减肥版\\正则v2.1 通用（最新）\\regex-【打工喵】替换用户消息.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "0927MoM正则优化版-多合一版本_需要新版酒馆_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v2.9\\正则v5.29\\0927MoM正则优化版-多合一版本（需要新版酒馆）.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\0927MoM正则优化版-多合一版本_需要新版酒馆_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "_MoM_大总结_大纲_剧情QR_0927_2_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\快捷回复\\【MoM】大总结+大纲+剧情QR 0927 (2).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "果实V5_3正则合集",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\多合一版本 （二选一）\\果实V5.3正则合集.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\果实V5_3正则合集.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom可选-_5_小剧场修复_1012_电波系_yuki_2_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom可选-[5]小剧场修复（1012）@电波系@yuki (2).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom可选-_5_小剧场修复_1012_电波系_yuki-2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom可选-[5]小剧场修复（1012）@电波系@yuki-2.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom可选-_6_去掉正文里的-号_必须开摘要_0910_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom可选-[6]去掉正文里的-号，必须开摘要（0910）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom必选-_1_清除多余内容_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom必选-[1]清除多余内容(0927).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom必选-_2_5楼外只发送摘要和角色表_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom必选-[2]5楼外只发送摘要和角色表(0927).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom必选-_3_3楼外伏笔不发送给ai_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom必选-[3]3楼外伏笔不发送给ai(0927).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom必选-_4_不发送小剧场_序言_选项给ai_0927_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom必选-[4]不发送小剧场、序言、选项给ai(0927) (1).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom必选-_4_不发送小剧场_序言_选项给ai_0927_-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom必选-[4]不发送小剧场、序言、选项给ai(0927)-1.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_10_顶部状态栏夜间版_电波系_maru",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[10]顶部状态栏夜间版@电波系@maru.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_11_摘要幽灵模式_fawn_1010_2_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[11]摘要幽灵模式@fawn(1010) (2).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_11_摘要幽灵模式_fawn_1010_-2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[11]摘要幽灵模式@fawn(1010)-2.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_11_新版摘要双色版_kkm_1010_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[11]新版摘要双色版@kkm(1010) (1).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_11_新版摘要双色版_kkm_1010_-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[11]新版摘要双色版@kkm(1010)-1.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_11_新版摘要透明版_yuki_1010_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[11]新版摘要透明版@yuki(1010) (1).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_11_新版摘要透明版_yuki_1010_-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[11]新版摘要透明版@yuki(1010)-1.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_12_超级喵喵选择器自适配多选项_yuki_kkm_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[12]超级喵喵选择器自适配多选项@yuki@kkm (1).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_12_超级喵喵选择器自适配多选项_yuki_kkm-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[12]超级喵喵选择器自适配多选项@yuki@kkm-1.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_12_透明超级喵喵选择器_yuki",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[12]透明超级喵喵选择器@yuki.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_13_角色表美化_yuki_1116_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[13]角色表美化@yuki（1116）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_14_纯文字剧场美化_1117_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[14]纯文字剧场美化（1117）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_7_cot美化_yuki_0913_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[7]cot美化@yuki（0913）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_8_表情包美化-需要配合表情包词条_0913_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[8]表情包美化-需要配合表情包词条(0913) (1).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_8_表情包美化-需要配合表情包词条_0913_-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[8]表情包美化-需要配合表情包词条(0913)-1.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_9_开篇序言双色版_yuki_kkm",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[9]开篇序言双色版@yuki@kkm.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_9_开篇序言透明版_yuki_1116_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[9]开篇序言透明版@yuki（1116）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_9_超级序言_1116___电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\正则包版本 （二选一）\\regex-mom美化-[9]超级序言（1116）_@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_7_cot美化_yuki_0913_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\美化正则（选开）\\regex-mom美化-[7]cot美化@yuki（0913）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_8_表情包美化-需要配合表情包词条_0913_-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.3\\正则v5.3\\美化正则（选开）\\regex-mom美化-[8]表情包美化-需要配合表情包词条(0913)-1.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "_MoM_大总结_大纲_剧情QR_0927_2_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\快捷回复\\【MoM】大总结+大纲+剧情QR 0927 (2).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_7_cot美化_yuki_0913_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\regex-mom美化-[7]cot美化@yuki（0913）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_8_表情包美化-需要配合表情包词条_0913_-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\regex-mom美化-[8]表情包美化-需要配合表情包词条(0913)-1.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom可选-_5_小剧场修复_1012_电波系_yuki-2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom可选-[5]小剧场修复（1012）@电波系@yuki-2.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom可选-_6_去掉正文里的-号_必须开摘要_0910_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom可选-[6]去掉正文里的-号，必须开摘要（0910）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom必选-_1_清除多余内容_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom必选-[1]清除多余内容(0927).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom必选-_2_5楼外只发送摘要和角色表_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom必选-[2]5楼外只发送摘要和角色表(0927).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom必选-_3_3楼外伏笔不发送给ai_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom必选-[3]3楼外伏笔不发送给ai(0927).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom必选-_4_不发送小剧场_序言_选项给ai_1124_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom必选-[4]不发送小剧场、序言、选项给ai(1124).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_10_顶部状态栏夜间版_电波系_maru",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[10]顶部状态栏夜间版@电波系@maru.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_11_摘要幽灵模式_fawn_1010_-2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[11]摘要幽灵模式@fawn(1010)-2.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_11_新版摘要双色版_kkm_1010_-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[11]新版摘要双色版@kkm(1010)-1.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_11_新版摘要透明版_yuki_1010_-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[11]新版摘要透明版@yuki(1010)-1.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_12_超级喵喵选择器自适配多选项_yuki_kkm-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[12]超级喵喵选择器自适配多选项@yuki@kkm-1.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_12_透明超级喵喵选择器_yuki",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[12]透明超级喵喵选择器@yuki.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_13_角色表美化_yuki_1116_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[13]角色表美化@yuki（1116）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_14_纯文字剧场美化_1117_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[14]纯文字剧场美化（1117）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_9_开篇序言双色版_1124_yuki_kkm",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[9]开篇序言双色版（1124）@yuki@kkm.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_9_开篇序言透明版_yuki_1116_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[9]开篇序言透明版@yuki（1116）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_9_超级序言_1123___电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[9]超级序言（1123）_@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "果实V5_3正则多合一版本1124",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\v5.31\\正则v5.31\\多合一版\\果实V5.3正则多合一版本1124.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\果实V5_3正则多合一版本1124.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "_MoM_大总结_大纲_剧情QR_0927_2_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\快捷回复\\【MoM】大总结+大纲+剧情QR 0927 (2).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_7_cot美化_yuki_0913_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\regex-mom美化-[7]cot美化@yuki（0913）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_8_表情包美化-需要配合表情包词条_0913_-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\regex-mom美化-[8]表情包美化-需要配合表情包词条(0913)-1.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom可选-_5_小剧场修复_1012_电波系_yuki-2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom可选-[5]小剧场修复（1012）@电波系@yuki-2.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom可选-_6_去掉正文里的-号_必须开摘要_0910_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom可选-[6]去掉正文里的-号，必须开摘要（0910）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom必选-_1_清除多余内容_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom必选-[1]清除多余内容(0927).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom必选-_2_5楼外只发送摘要和角色表_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom必选-[2]5楼外只发送摘要和角色表(0927).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom必选-_3_3楼外伏笔不发送给ai_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom必选-[3]3楼外伏笔不发送给ai(0927).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom必选-_4_不发送小剧场_序言_选项给ai_1124_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom必选-[4]不发送小剧场、序言、选项给ai(1124).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_10_顶部状态栏夜间版_电波系_maru",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[10]顶部状态栏夜间版@电波系@maru.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_11_摘要幽灵模式_fawn_1010_-2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[11]摘要幽灵模式@fawn(1010)-2.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_11_新版摘要双色版_kkm_1010_-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[11]新版摘要双色版@kkm(1010)-1.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_11_新版摘要透明版_yuki_1010_-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[11]新版摘要透明版@yuki(1010)-1.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_12_超级喵喵选择器自适配多选项_yuki_kkm-1",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[12]超级喵喵选择器自适配多选项@yuki@kkm-1.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_12_透明超级喵喵选择器_yuki",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[12]透明超级喵喵选择器@yuki.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_13_角色表美化_yuki_1116_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[13]角色表美化@yuki（1116）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_14_纯文字剧场美化_1117_电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[14]纯文字剧场美化（1117）@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_9_开篇序言双色版_1124_yuki_kkm",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[9]开篇序言双色版（1124）@yuki@kkm.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_9_开篇序言透明版_yuki_1116_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[9]开篇序言透明版@yuki（1116）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_9_超级序言_1123___电波系",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\压缩包版\\果实V5.3-1124正则\\regex-mom美化-[9]超级序言（1123）_@电波系.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "果实V5_3正则多合一版本1124",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\果实v5.32\\正则\\多合一版\\果实V5.3正则多合一版本1124.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\果实V5_3正则多合一版本1124.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom-_选开_梦中身-思维链移除",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\新版\\【MoM】梦中身-新版正则（mom摘要用）\\regex-mom-(选开)梦中身-思维链移除.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom-梦中身-①摘要_①和②二选一_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\新版\\【MoM】梦中身-新版正则（mom摘要用）\\regex-mom-梦中身-①摘要[①和②二选一].json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom-梦中身-①选项_①和②二选一_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\新版\\【MoM】梦中身-新版正则（mom摘要用）\\regex-mom-梦中身-①选项[①和②二选一].json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom-梦中身-②摘要_选项_开选项条目可用_①和②二选一_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\新版\\【MoM】梦中身-新版正则（mom摘要用）\\regex-mom-梦中身-②摘要＋选项[开选项条目可用，①和②二选一].json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom选开-_3_去除历史用户消息_慎开_跳层回复再开_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\新版\\【MoM】梦中身-新版正则（mom摘要用）\\regex-mom选开-[3]去除历史用户消息（慎开，跳层回复再开）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_1_5楼外只发送摘要和角色表给ai",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\新版\\【MoM】梦中身-新版正则（mom摘要用）\\regex-【mom】[1]5楼外只发送摘要和角色表给ai.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_mom_2_只发送最后选项给ai_把最小深度删去改为无限则对ai隐藏全部选项_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\新版\\【MoM】梦中身-新版正则（mom摘要用）\\regex-【mom】[2]只发送最后选项给ai(把最小深度删去改为无限则对ai隐藏全部选项).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-ly-_不发送_以前的用户输入-慎选",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\旧版\\【Lyean】梦中身-旧版正则（ly摘要用）\\【Lyean】梦中身-旧版正则（ly摘要用）\\regex-ly-[不发送]以前的用户输入-慎选.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom-梦中身-选项",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\旧版\\【Lyean】梦中身-旧版正则（ly摘要用）\\【Lyean】梦中身-旧版正则（ly摘要用）\\regex-mom-梦中身-选项.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_lyean_不发送_5楼以上除摘要外文本",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\旧版\\【Lyean】梦中身-旧版正则（ly摘要用）\\【Lyean】梦中身-旧版正则（ly摘要用）\\regex-【lyean】[不发送]5楼以上除摘要外文本.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_lyean_不发送_5楼以下摘要文本",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\旧版\\【Lyean】梦中身-旧版正则（ly摘要用）\\【Lyean】梦中身-旧版正则（ly摘要用）\\regex-【lyean】[不发送]5楼以下摘要文本.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-旧版-梦中身-摘要美化_毛玻璃_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\旧版\\【Lyean】梦中身-旧版正则（ly摘要用）\\【Lyean】梦中身-旧版正则（ly摘要用）\\regex-旧版-梦中身-摘要美化（毛玻璃）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-旧版-梦中身-欲望计数-2选1_美化版_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\旧版\\【Lyean】梦中身-旧版正则（ly摘要用）\\【Lyean】梦中身-旧版正则（ly摘要用）\\regex-旧版-梦中身-欲望计数-2选1(美化版).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-旧版-梦中身-欲望计数-2选1_隐藏版_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\旧版\\【Lyean】梦中身-旧版正则（ly摘要用）\\【Lyean】梦中身-旧版正则（ly摘要用）\\regex-旧版-梦中身-欲望计数-2选1（隐藏版）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-梦中身-思维链移除_与解析二选一_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\v2.5\\正则\\旧版\\【Lyean】梦中身-旧版正则（ly摘要用）\\【Lyean】梦中身-旧版正则（ly摘要用）\\regex-梦中身-思维链移除（与解析二选一）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom-梦中身-①摘要_①和②二选一_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\正则v3.0\\regex-mom-梦中身-①摘要[①和②二选一].json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom-梦中身-①选项_①和②二选一_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\正则v3.0\\regex-mom-梦中身-①选项[①和②二选一].json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom-梦中身-②摘要_选项_开选项条目可用_①和②二选一_1_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\正则v3.0\\regex-mom-梦中身-②摘要＋选项[开选项条目可用，①和②二选一](1).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom必选-_2_5楼外只发送摘要和角色表_0927_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\正则v3.0\\regex-mom必选-[2]5楼外只发送摘要和角色表(0927).json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-梦中身-思维链移除_与解析二选一_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\梦中身v3.0\\正则v3.0\\regex-梦中身-思维链移除（与解析二选一）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-janus时间栏美化-无色",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\灵魂典藏馆v5.4\\可选（状态栏美化）\\regex-janus时间栏美化-无色.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-janus时间栏美化-电波",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\灵魂典藏馆v5.4\\可选（状态栏美化）\\regex-janus时间栏美化-电波.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-janus时间栏美化-粉蓝潮汐",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\灵魂典藏馆v5.4\\可选（状态栏美化）\\regex-janus时间栏美化-粉蓝潮汐.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-janus时间栏美化-黑白夜间",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\灵魂典藏馆v5.4\\可选（状态栏美化）\\regex-janus时间栏美化-黑白夜间.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-janus时间栏美化-黑白日间",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\灵魂典藏馆v5.4\\可选（状态栏美化）\\regex-janus时间栏美化-黑白日间.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_janus_1-输入包装",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\灵魂典藏馆v5.4\\正则（按序号摆放）\\regex-【janus】1-输入包装.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_janus_2-隐藏cot",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\灵魂典藏馆v5.4\\正则（按序号摆放）\\regex-【janus】2-隐藏cot.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_janus_3-2楼外仅保留摘要",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\灵魂典藏馆v5.4\\正则（按序号摆放）\\regex-【janus】3-2楼外仅保留摘要.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_janus_4-摘要美化",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\灵魂典藏馆v5.4\\正则（按序号摆放）\\regex-【janus】4-摘要美化.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_留光_-_1_添加tag",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\留光v1.7\\正则\\regex-【留光】-（1）添加tag.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_留光_-_2_移除思维链",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\留光v1.7\\正则\\regex-【留光】-（2）移除思维链.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_留光_-_3_保留4层正文",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\留光v1.7\\正则\\regex-【留光】-（3）保留4层正文.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_留光_-_4_不发送剧场",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\留光v1.7\\正则\\regex-【留光】-（4）不发送剧场.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_留光_-_5选开_不发送5楼之前用户消息",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\留光v1.7\\正则\\regex-【留光】-（5选开）不发送5楼之前用户消息.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_留光_-_6_对话模式表情包",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\留光v1.7\\正则\\regex-【留光】-（6）对话模式表情包.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_留光_-_7选开_只发送最新用户输入",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\留光v1.7\\正则\\regex-【留光】-（7选开）只发送最新用户输入.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "_MoM_大总结_大纲_剧情QR_0927",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\MoM版必备快捷回复\\【MoM】大总结+大纲+剧情QR 0927.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "索多玛_正则卡",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\V1.1.2\\正则卡（导入角色卡，将局部正则移至全局）\\索多玛⌖正则卡.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_12_透明超级喵喵选择器_yuki",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\V1.1.2\\美化正则\\regex-mom美化-[12]透明超级喵喵选择器@yuki.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "索多玛_正则卡",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\V1.2.3\\正则卡（导入角色卡，将局部正则移至全局）\\索多玛⌖正则卡.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-mom美化-_12_透明超级喵喵选择器_yuki",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\V1.2.3\\美化正则\\regex-mom美化-[12]透明超级喵喵选择器@yuki.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "MoM_0927正则_多合一版-需要最新酒馆_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\正则v1.2.4 适配3.0版（最新）\\MoM版（二选一）\\MoM 0927正则（多合一版-需要最新酒馆）.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\MoM_0927正则_多合一版-需要最新酒馆_.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "本体正则",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\索多玛 · Peccadex V1.2.4\\正则v1.2.4 适配3.0版（最新）\\皇帝版（二选一）\\本体正则.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\本体正则.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "_茉莉文集_快速回复",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\茉莉文集v0.521\\快速回复\\《茉莉文集》快速回复.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_行间_-_1_添加tag",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\行间v1.6\\正则\\regex-【行间】-（1）添加tag.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_行间_-_2_移除思维链",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\行间v1.6\\正则\\regex-【行间】-（2）移除思维链.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_行间_-_3_保留4层正文",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\行间v1.6\\正则\\regex-【行间】-（3）保留4层正文.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_行间_-_4_不发送剧场",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\行间v1.6\\正则\\regex-【行间】-（4）不发送剧场.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-_行间_-_5_不发送小剧场",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设1\\行间v1.6\\正则\\regex-【行间】-（5）不发送小剧场.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-监察者历史消息",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\诸神黄昏\\regex-监察者历史消息.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-监察者最新输入",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\诸神黄昏\\regex-监察者最新输入.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-神-2层因果之树⑥",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\诸神黄昏\\regex-神-2层因果之树⑥.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-神-2层正文头部⑧",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\诸神黄昏\\regex-神-2层正文头部⑧.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-神-2层缘契天定⑤",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\诸神黄昏\\regex-神-2层缘契天定⑤.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-神-2层行策录⑦",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\诸神黄昏\\regex-神-2层行策录⑦.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-神-保留5层正文②",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\诸神黄昏\\regex-神-保留5层正文②.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-神-删__thinking_前①",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\诸神黄昏\\regex-神-删__thinking_前①.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-神-删除命运回响④",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\诸神黄昏\\regex-神-删除命运回响④.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-神-删除小剧场③",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\诸神黄昏\\regex-神-删除小剧场③.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-神-删除思维链①",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\诸神黄昏\\regex-神-删除思维链①.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-神-头部标签隐藏⑨",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\诸神黄昏\\regex-神-头部标签隐藏⑨.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-神-标签删除⑩",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\诸神黄昏\\regex-神-标签删除⑩.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "酒馆助手脚本-象牙塔QR_0117_",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\象牙塔2.0\\【0117打包需解压】象牙塔 2.0.0 Ver @电波系\\快速回复（导入预设时会自带，如果绑定失败再单独导入）\\酒馆助手脚本-象牙塔QR（0117）.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "象牙塔正则_260117_-多合一版",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设2\\象牙塔2.0\\【0117打包需解压】象牙塔 2.0.0 Ver @电波系\\配套正则（导入预设时会自带，如果绑定失败再单独导入）\\象牙塔正则（260117）-多合一版.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\象牙塔正则_260117_-多合一版.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-2026-01-25T15_55_09_775Z",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设3\\恒序\\01-v1.2\\恒·序v1.2实验版（先解压再导入）\\正则打包json\\regex-2026-01-25T15_55_09.775Z.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\regex-2026-01-25T15_55_09_775Z.json",
+      "status": "parsed"
+    },
+    {
+      "kind": "regex",
+      "id": "酒馆助手脚本-_SoliUmbra_预设内置正则_v2",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设3\\恒序\\01-v1.2\\恒·序v1.2实验版（先解压再导入）\\酒馆助手脚本（预设导入自带，如果没有再单独导入）\\酒馆助手脚本-【SoliUmbra】预设内置正则 v2.json",
+      "status": "skipped",
+      "message": "no regex rules"
+    },
+    {
+      "kind": "regex",
+      "id": "regex-2026-01-25T15_55_09_775Z",
+      "source": "D:\\codebaby\\Opencode--AIRP-SillyTavern\\presets\\预设3\\恒序\\regex-2026-01-25T15_55_09.775Z.json",
+      "target": "D:\\codebaby\\omp\\agent-tavern-next\\data\\regex\\regex-2026-01-25T15_55_09_775Z.json",
+      "status": "parsed"
+    }
+  ]
+}

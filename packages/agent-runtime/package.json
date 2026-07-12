@@ -1,0 +1,23 @@
+{
+  "name": "@agent-tavern/agent-runtime",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@agent-tavern/shared": "workspace:*"
+  },
+  "peerDependencies": {
+    "@oh-my-pi/pi-coding-agent": "^16.4.6"
+  },
+  "peerDependenciesMeta": {
+    "@oh-my-pi/pi-coding-agent": {
+      "optional": true
+    }
+  }
+}

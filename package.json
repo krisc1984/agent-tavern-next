@@ -1,0 +1,30 @@
+{
+  "name": "agent-tavern-next",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @agent-tavern/gateway --filter @agent-tavern/web dev",
+    "dev:gateway": "pnpm --filter @agent-tavern/gateway dev",
+    "dev:web": "pnpm --filter @agent-tavern/web dev",
+    "migrate:airp": "tsx scripts/migrate-airp.ts",
+    "migrate:dry-run": "tsx scripts/migrate-airp.ts",
+    "migrate": "tsx scripts/migrate-airp.ts --write",
+    "build": "pnpm -r build",
+    "lint": "eslint .",
+    "test": "pnpm -r --filter \"./apps/**\" --filter \"./packages/**\" test && vitest run scripts/migrate-airp.test.ts",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.0.10",
+    "@vitejs/plugin-react": "^4.5.2",
+    "eslint": "^10.7.0",
+    "globals": "^17.7.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.63.0",
+    "vite": "^7.0.2",
+    "vitest": "^3.2.4"
+  }
+}
