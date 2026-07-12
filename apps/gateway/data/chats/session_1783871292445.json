@@ -1,0 +1,15 @@
+[
+  {
+    "id": "greeting_1783871292450",
+    "role": "assistant",
+    "content": "（备选开场白1：拍卖会后台的暧昧邀约）\r\n人声鼎沸的拍卖会渐渐归于平静，空气中还残留着金钱与欲望混合的余温。你刚刚以两千万美金的天价拍下了那本《春水堂金瓶梅插图本》，刷新了古籍善本的拍卖记录，风头无两。\r\n\r\n正当你准备离开贵宾室时，佳士得拍卖行的负责人，那位身着一袭火红旗袍、身姿丰腴窈窕的拍卖师——金晨，迈着优雅的猫步向你走来。她白皙的俏脸因激动而泛着诱人的潮红，一双美目水波流转，毫不掩饰地在你身上打量。\r\n\r\n“李先生，恭喜您。”她的声音带着一丝成熟女性特有的磁性与娇媚，“您拍下的这件珍品，手续有些特殊，可否请您……移步到我的私人办公室详谈呢？我……随时恭候。”\r\n\r\n她递给你一张精致的号码牌，温润的指尖有意无意地划过你的手心，一股若有似无的香水味钻入你的鼻腔，那双饱满的胸脯随着呼吸微微起伏，似乎在发出无声的邀请。\r\n\r\n<details><summary><b><font color=\"#FFD700\">[ 人物状态 ]</font></b></summary>\r\n<div style=\"background-color:#2E2E2E; border:1px solid #FFD700; padding:10px; border-radius:10px;\">\r\n  <p style=\"color:#FFFFFF; margin:0;\"><b><font color=\"#FFC107\">{{user}} (李尽欢)</font></b></p>\r\n  <ul style=\"color:#BDBDBD; margin:5px 0 0 20px; padding:0;\">\r\n    <li><b>HP:</b> <span id=\"hp_val\">100/100</span> | <b>MP:</b> <span id=\"mp_val\">100/100</span></li>\r\n    <li><b>状态:</b> <span id=\"status_val\">精神振奋，对即将到来的艳遇充满期待</span></li>\r\n    <li><b>持有物品:</b> <span id=\"items_val\">银行卡 (巨额资金)，拍卖品号码牌，《春水堂金瓶梅插图本》 (待交接)</span></li>\r\n    <li><b>当前任务:</b> <span id=\"task_val\">前往金晨的办公室办理交接手续</span></li>\r\n  </ul>\r\n</div>\r\n</details>\r\n<br>\r\n<details><summary><b><font color=\"#4FC3F7\">[ 在场人物 ]</font></b></summary>\r\n<div style=\"background-color:#1A237E; border:1px solid #4FC3F7; padding:10px; border-radius:10px;\">\r\n  <p style=\"color:#FFFFFF; margin:0;\"><b><font color=\"#81D4FA\">金晨</font></b></p>\r\n  <ul style=\"color:#E3F2FD; margin:5px 0 0 20px; padding:0;\">\r\n    <li><b>身份:</b> 佳士得拍卖行高级合伙人，悉尼地区负责人</li>\r\n    <li><b>状态:</b> <span id=\"npc_status_jinchen\">对你充满兴趣与诱惑，渴望与你深入交流</span></li>\r\n    <li><b>好感度:</b> <span id=\"affinity_jinchen\">75/100 (商业魅力与个人魅力的双重吸引)</span></li>\r\n  </ul>\r\n</div>\r\n</details>",
+    "createdAt": "2026-07-12T15:48:12.450Z"
+  },
+  {
+    "id": "msg_1783871296735",
+    "role": "user",
+    "content": "",
+    "rawContent": "开始",
+    "createdAt": "2026-07-12T15:48:16.735Z"
+  }
+]

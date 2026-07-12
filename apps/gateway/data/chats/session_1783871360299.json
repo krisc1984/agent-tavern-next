@@ -1,0 +1,22 @@
+[
+  {
+    "id": "greeting_1783871360301",
+    "role": "assistant",
+    "content": "请结合酒馆专属大模型Deepseek Tavern Pro使用本角色卡，能够获得更好的效果，酒馆专属大模型是专门为酒馆微调的专属创作模型，内置破限，上下文遵循更好，创作能力更强，价格非常亲民，网址为：deepseektavern.com， 欢迎大家注册使用。更多角色卡，预设，世界书，酒馆教程，酒馆启动器。请访问https://about.deepseektavern.com/。\r\n\r\n——作者 磊哥哥网络获取",
+    "createdAt": "2026-07-12T15:49:20.301Z"
+  },
+  {
+    "id": "msg_1783871366187",
+    "role": "user",
+    "content": "",
+    "rawContent": "开始",
+    "createdAt": "2026-07-12T15:49:26.187Z"
+  },
+  {
+    "id": "msg_1783871366313",
+    "role": "assistant",
+    "content": "已收到你的输入。我会基于当前角色卡、预设、世界书和记忆继续推进这一轮叙事。\n\n>",
+    "rawContent": "已收到你的输入。我会基于当前角色卡、预设、世界书和记忆继续推进这一轮叙事。\n\n> ",
+    "createdAt": "2026-07-12T15:49:26.313Z"
+  }
+]

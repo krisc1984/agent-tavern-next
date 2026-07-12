@@ -10,14 +10,7 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@agent-tavern/shared": "workspace:*"
-  },
-  "peerDependencies": {
+    "@agent-tavern/shared": "workspace:*",
     "@oh-my-pi/pi-coding-agent": "^16.4.6"
-  },
-  "peerDependenciesMeta": {
-    "@oh-my-pi/pi-coding-agent": {
-      "optional": true
-    }
   }
 }

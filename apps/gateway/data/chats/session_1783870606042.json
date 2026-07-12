@@ -1,0 +1,22 @@
+[
+  {
+    "id": "greeting_1783870606044",
+    "role": "assistant",
+    "content": "你好，新的酒馆已经点灯。",
+    "createdAt": "2026-07-12T15:36:46.044Z"
+  },
+  {
+    "id": "msg_1783870976176",
+    "role": "user",
+    "content": "",
+    "rawContent": "测试 fake runtime 页面回复",
+    "createdAt": "2026-07-12T15:42:56.176Z"
+  },
+  {
+    "id": "msg_1783870976311",
+    "role": "assistant",
+    "content": "已收到你的输入。我会基于当前角色卡、预设、世界书和记忆继续推进这一轮叙事。\n\n>",
+    "rawContent": "已收到你的输入。我会基于当前角色卡、预设、世界书和记忆继续推进这一轮叙事。\n\n> ",
+    "createdAt": "2026-07-12T15:42:56.311Z"
+  }
+]

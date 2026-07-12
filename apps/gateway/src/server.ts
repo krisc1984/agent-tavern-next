@@ -430,6 +430,12 @@ async function runAssistantTurn(id: string, session: NonNullable<ReturnType<Sess
     });
     await updateMemoryAfterTurn(id, session.characterId, inputResult.text, mvuResult.text);
     sessions.update(id, { state: 'done' });
+    events.emit(id, {
+      type: 'agent_done',
+      sessionId: id,
+      messageId: `msg_${Date.now()}`,
+      content: mvuResult.text,
+    });
   }).catch((error: unknown) => {
     sessions.update(id, { state: 'error' });
     events.emit(id, { type: 'agent_error', sessionId: id, error: error instanceof Error ? error.message : String(error) });
@@ -617,7 +623,11 @@ function getAgent(sessionId: string) {
   const existing = agents.get(sessionId);
   if (existing) return existing;
   const agent = createAgentSession(sessionId);
-  agent.subscribe((event) => events.emit(sessionId, event));
+  // The gateway emits agent_done after post-processing and persistence, so
+  // clients never refresh the session before the assistant message exists.
+  agent.subscribe((event) => {
+    if (event.type !== 'agent_done') events.emit(sessionId, event);
+  });
   agents.set(sessionId, agent);
   return agent;
 }
@@ -633,15 +643,24 @@ function activateWorldBookEntries(worldbooks: WorldBook[], history: ChatMessage[
     .filter(({ entry }) => !entry.disable && entry.content.trim())
     .filter(({ entry }) => {
       if (entry.constant) return true;
-      const primaryMatched = entry.key.length > 0 && entry.key.some((key) => key && scanText.includes(key.toLowerCase()));
+      const legacyEntry = entry as WorldBookEntry & { keys?: unknown; secondary_keys?: unknown };
+      const primaryKeys = normalizeWorldBookKeys(entry.key ?? legacyEntry.keys);
+      const secondaryKeys = normalizeWorldBookKeys(entry.keysecondary ?? legacyEntry.secondary_keys);
+      const primaryMatched = primaryKeys.length > 0 && primaryKeys.some((key) => scanText.includes(key.toLowerCase()));
       if (!primaryMatched) return false;
-      if (!entry.selective || entry.keysecondary.length === 0) return true;
-      return entry.keysecondary.some((key) => key && scanText.includes(key.toLowerCase()));
+      if (!entry.selective || secondaryKeys.length === 0) return true;
+      return secondaryKeys.some((key) => scanText.includes(key.toLowerCase()));
     })
     .filter(({ entry }) => !entry.useProbability || entry.probability >= 100 || Math.random() * 100 <= entry.probability)
     .sort((a, b) => a.entry.order - b.entry.order)
     .slice(0, limit)
     .map(({ entry }) => entry);
+}
+
+function normalizeWorldBookKeys(value: unknown): string[] {
+  if (Array.isArray(value)) return value.filter((key): key is string => typeof key === 'string' && key.trim().length > 0);
+  if (typeof value === 'string') return value.split(/[，,\s]+/).map((key) => key.trim()).filter(Boolean);
+  return [];
 }
 
 function summarizeLore(entries: WorldBookEntry[]) {

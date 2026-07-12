@@ -1,0 +1,55 @@
+[
+  {
+    "type": "session_created",
+    "sessionId": "session_1783870779438"
+  },
+  {
+    "type": "worldbook_activated",
+    "sessionId": "session_1783870779438",
+    "entries": []
+  },
+  {
+    "type": "prompt_compiled",
+    "sessionId": "session_1783870779438",
+    "summary": {
+      "totalEstimatedTokens": 141,
+      "blockCount": 5,
+      "warnings": []
+    }
+  },
+  {
+    "type": "agent_start",
+    "sessionId": "session_1783870779438",
+    "model": "fake-agent"
+  },
+  {
+    "type": "message_delta",
+    "sessionId": "session_1783870779438",
+    "delta": "已收到你的输入。我会基于当前角色卡、预设、世界书"
+  },
+  {
+    "type": "message_delta",
+    "sessionId": "session_1783870779438",
+    "delta": "和记忆继续推进这一轮叙事。\n\n> 测试 fake"
+  },
+  {
+    "type": "message_delta",
+    "sessionId": "session_1783870779438",
+    "delta": " runtime 返回"
+  },
+  {
+    "type": "memory_updated",
+    "sessionId": "session_1783870779438",
+    "files": [
+      "project.md",
+      "story_plan.md",
+      "events.md"
+    ]
+  },
+  {
+    "type": "agent_done",
+    "sessionId": "session_1783870779438",
+    "messageId": "msg_1783870779552",
+    "content": "已收到你的输入。我会基于当前角色卡、预设、世界书和记忆继续推进这一轮叙事。\n\n> 测试 fake runtime 返回"
+  }
+]

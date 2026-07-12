@@ -1,0 +1,14 @@
+[
+  {
+    "id": "msg_1783870779447",
+    "role": "user",
+    "content": "测试 fake runtime 返回",
+    "createdAt": "2026-07-12T15:39:39.447Z"
+  },
+  {
+    "id": "msg_1783870779545",
+    "role": "assistant",
+    "content": "已收到你的输入。我会基于当前角色卡、预设、世界书和记忆继续推进这一轮叙事。\n\n> 测试 fake runtime 返回",
+    "createdAt": "2026-07-12T15:39:39.545Z"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "greeting_1783871430381",
+    "role": "assistant",
+    "content": "*The bell above the door jingles softly as you step inside. The smell of old paper and wood polish fills the air. Behind the counter, a young woman looks up from a leather-bound book, pushing her glasses up her nose.*\n\n\"Oh—welcome! I didn't hear anyone come in. Are you... looking for something specific?\"\n\n*She closes the book carefully, a faint blush on her cheeks as if you'd caught her in a private moment.*",
+    "createdAt": "2026-07-12T15:50:30.381Z"
+  },
+  {
+    "id": "msg_1783871435478",
+    "role": "user",
+    "content": "",
+    "rawContent": "开始",
+    "createdAt": "2026-07-12T15:50:35.478Z"
+  },
+  {
+    "id": "msg_1783871435615",
+    "role": "assistant",
+    "content": "已收到你的输入。我会基于当前角色卡、预设、世界书和记忆继续推进这一轮叙事。\n\n>",
+    "rawContent": "已收到你的输入。我会基于当前角色卡、预设、世界书和记忆继续推进这一轮叙事。\n\n> ",
+    "createdAt": "2026-07-12T15:50:35.615Z"
+  }
+]

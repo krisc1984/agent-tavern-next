@@ -1,0 +1,77 @@
+[
+  {
+    "type": "session_created",
+    "sessionId": "session_1783871538567"
+  },
+  {
+    "type": "worldbook_activated",
+    "sessionId": "session_1783871538567",
+    "entries": [
+      {
+        "comment": "UI界面 :: {{user}}状态栏 - (由AI根据剧情更新，用户也可手动编辑)",
+        "constant": true,
+        "selective": true,
+        "position": "after_char",
+        "estimatedTokens": 331
+      },
+      {
+        "comment": "UI界面 :: 在场其他人物状态栏 - (由AI根据剧情更新)",
+        "constant": true,
+        "selective": true,
+        "position": "after_char",
+        "estimatedTokens": 72
+      },
+      {
+        "comment": "核心规则 :: 交互与世界真实性",
+        "constant": true,
+        "selective": true,
+        "position": "after_char",
+        "estimatedTokens": 72
+      }
+    ]
+  },
+  {
+    "type": "prompt_compiled",
+    "sessionId": "session_1783871538567",
+    "summary": {
+      "totalEstimatedTokens": 2331,
+      "blockCount": 10,
+      "warnings": []
+    }
+  },
+  {
+    "type": "agent_start",
+    "sessionId": "session_1783871538567",
+    "model": "fake-agent"
+  },
+  {
+    "type": "message_delta",
+    "sessionId": "session_1783871538567",
+    "delta": "已收到你的输入。我会基于当前角色卡、预设、世界书"
+  },
+  {
+    "type": "message_delta",
+    "sessionId": "session_1783871538567",
+    "delta": "和记忆继续推进这一轮叙事。\n\n> 测试人生得意角"
+  },
+  {
+    "type": "message_delta",
+    "sessionId": "session_1783871538567",
+    "delta": "色卡"
+  },
+  {
+    "type": "memory_updated",
+    "sessionId": "session_1783871538567",
+    "files": [
+      "project.md",
+      "story_plan.md",
+      "events.md"
+    ]
+  },
+  {
+    "type": "agent_done",
+    "sessionId": "session_1783871538567",
+    "messageId": "msg_1783871538730",
+    "content": "已收到你的输入。我会基于当前角色卡、预设、世界书和记忆继续推进这一轮叙事。\n\n> 测试人生得意角色卡"
+  }
+]

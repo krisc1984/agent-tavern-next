@@ -470,7 +470,11 @@ export function App() {
 
   useEffect(() => {
     void bootstrap();
-    return () => wsRef.current?.close();
+    return () => {
+      const ws = wsRef.current;
+      wsRef.current = null;
+      ws?.close();
+    };
   }, []);
 
   const status = useMemo(() => session?.state ?? 'idle', [session]);
@@ -615,6 +619,12 @@ export function App() {
         void refreshSession(sessionId);
       }
     };
+    ws.onclose = () => {
+      if (wsRef.current !== ws) return;
+      window.setTimeout(() => {
+        if (wsRef.current === ws) connectEvents(sessionId);
+      }, 750);
+    };
     wsRef.current = ws;
   }
 
@@ -753,6 +763,22 @@ export function App() {
     setCompiledPrompt(payload.compiled ?? compiledPrompt);
     setActivatedLore(payload.activatedLore ?? activatedLore);
     await refreshSessionHistory();
+    void pollSessionUntilComplete(session.id);
+  }
+
+  async function pollSessionUntilComplete(sessionId: string) {
+    for (let attempt = 0; attempt < 40; attempt += 1) {
+      await new Promise((resolve) => window.setTimeout(resolve, 250));
+      const response = await fetch(`/api/sessions/${sessionId}`);
+      if (!response.ok) return;
+      const payload = (await response.json()) as SessionPayload;
+      if (payload.session?.state === 'running') continue;
+      if (payload.session) setSession(payload.session);
+      if (payload.messages) setMessages(payload.messages);
+      setStreamingText('');
+      await refreshSessionHistory();
+      return;
+    }
   }
 
   async function runSessionAction(action: 'reroll' | 'rollback' | 'continue') {

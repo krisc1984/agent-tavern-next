@@ -1,0 +1,22 @@
+[
+  {
+    "type": "session_created",
+    "sessionId": "session_1783871388504"
+  },
+  {
+    "type": "regex_applied",
+    "sessionId": "session_1783871388504",
+    "stage": "input_pre",
+    "ruleName": "用户消息添加标签",
+    "beforeHash": "d2bb025a2e",
+    "afterHash": "a5b65c1d02"
+  },
+  {
+    "type": "regex_applied",
+    "sessionId": "session_1783871388504",
+    "stage": "input_pre",
+    "ruleName": "去除5楼外用户消息",
+    "beforeHash": "a5b65c1d02",
+    "afterHash": "e3b0c44298"
+  }
+]
